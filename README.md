@@ -1,11 +1,11 @@
-# Indian Equity Sector Rotation Dashboard 📈
+# Indian Equity Sector Rotation Dashboard 
 
 ## Overview
 This project is an interactive equity research dashboard designed to analyze and visualize the relative performance, momentum, and risk metrics of key Indian market sector indices (NIFTY 50, Bank, IT, Pharma, FMCG, Auto). 
 
 Built using Python and Streamlit, this tool is modeled after the analytical frameworks used in Asset Management Companies (AMCs) and Portfolio Management Services (PMS) to drive sector allocation decisions.
 
-## Why This Matters (Analytical Edge)
+## Why This Matters 
 Unlike standard stock trackers that only look at absolute returns, this dashboard focuses on the metrics that actually drive institutional portfolio construction:
 
 1. **Relative Strength Analysis**: Tracks sector performance relative to the NIFTY 50 benchmark to identify true outperformance.
